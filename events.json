@@ -2,144 +2,179 @@
  "source": "Forex Factory calendar feed",
  "events": [
   {
-   "u": "2026-11-23T08:15:00Z",
+   "u": "2026-11-29T10:15:00Z",
+   "c": "All",
+   "i": "g",
+   "t": "OPEC-JMMC Meetings"
+  },
+  {
+   "u": "2026-11-29T11:15:00Z",
+   "c": "All",
+   "i": "g",
+   "t": "OPEC Meetings"
+  },
+  {
+   "u": "2026-11-30T01:05:00Z",
+   "c": "JPY",
+   "i": "r",
+   "t": "BOJ Gov Ueda Speaks"
+  },
+  {
+   "u": "2026-11-30T07:29:00Z",
    "c": "EUR",
    "i": "g",
-   "t": "French Flash Manufacturing PMI",
-   "f": "49.8",
-   "p": "49.3"
+   "t": "German Prelim CPI m/m",
+   "f": "-0.3%",
+   "p": "-0.2%"
   },
   {
-   "u": "2026-11-23T08:15:00Z",
-   "c": "EUR",
-   "i": "g",
-   "t": "French Flash Services PMI",
-   "f": "47.4",
-   "p": "48.4"
-  },
-  {
-   "u": "2026-11-23T08:30:00Z",
-   "c": "EUR",
-   "i": "g",
-   "t": "German Flash Manufacturing PMI",
-   "f": "54.1",
-   "p": "54.2"
-  },
-  {
-   "u": "2026-11-23T08:30:00Z",
-   "c": "EUR",
-   "i": "g",
-   "t": "German Flash Services PMI",
-   "f": "52.4",
-   "p": "51.7"
-  },
-  {
-   "u": "2026-11-23T09:30:00Z",
-   "c": "GBP",
-   "i": "g",
-   "t": "Flash Manufacturing PMI",
-   "f": "53.0",
-   "p": "52.8"
-  },
-  {
-   "u": "2026-11-23T09:30:00Z",
-   "c": "GBP",
-   "i": "g",
-   "t": "Flash Services PMI",
-   "f": "53.0",
-   "p": "53.1"
-  },
-  {
-   "u": "2026-11-23T14:45:00Z",
-   "c": "USD",
-   "i": "g",
-   "t": "Flash Manufacturing PMI",
-   "f": "54.5",
-   "p": "56.0"
-  },
-  {
-   "u": "2026-11-23T14:45:00Z",
-   "c": "USD",
-   "i": "g",
-   "t": "Flash Services PMI",
-   "f": "55.6",
-   "p": "57.9"
-  },
-  {
-   "u": "2026-11-24T15:00:00Z",
-   "c": "USD",
-   "i": "g",
-   "t": "CB Consumer Confidence",
-   "f": "92.4",
-   "p": "91.7"
-  },
-  {
-   "u": "2026-11-24T17:25:00Z",
+   "u": "2026-11-30T13:30:00Z",
    "c": "CAD",
-   "i": "g",
-   "t": "BOC Gov Macklem Speaks"
+   "i": "r",
+   "t": "GDP m/m",
+   "f": "-0.1%",
+   "p": "0.0%"
   },
   {
-   "u": "2026-11-25T00:30:00Z",
+   "u": "2026-11-30T14:30:00Z",
+   "c": "EUR",
+   "i": "g",
+   "t": "ECB President Lagarde Speaks"
+  },
+  {
+   "u": "2026-11-30T16:30:00Z",
+   "c": "EUR",
+   "i": "g",
+   "t": "ECB President Lagarde Speaks"
+  },
+  {
+   "u": "2026-12-01T08:15:00Z",
    "c": "AUD",
+   "i": "r",
+   "t": "RBA Gov Bullock Speaks"
+  },
+  {
+   "u": "2026-12-01T10:00:00Z",
+   "c": "EUR",
+   "i": "g",
+   "t": "Core CPI Flash Estimate y/y",
+   "f": "2.6%",
+   "p": "2.5%"
+  },
+  {
+   "u": "2026-12-01T10:00:00Z",
+   "c": "EUR",
+   "i": "g",
+   "t": "CPI Flash Estimate y/y",
+   "f": "3.8%",
+   "p": "4.0%"
+  },
+  {
+   "u": "2026-12-01T15:00:00Z",
+   "c": "USD",
+   "i": "g",
+   "t": "ISM Manufacturing PMI",
+   "f": "55.2",
+   "p": "55.5"
+  },
+  {
+   "u": "2026-12-01T15:00:00Z",
+   "c": "USD",
+   "i": "g",
+   "t": "JOLTS Job Openings",
+   "f": "7.49M",
+   "p": "7.52M"
+  },
+  {
+   "u": "2026-12-02T00:30:00Z",
+   "c": "AUD",
+   "i": "r",
+   "t": "GDP q/q",
+   "f": "0.5%",
+   "p": "0.4%"
+  },
+  {
+   "u": "2026-12-02T07:30:00Z",
+   "c": "CHF",
    "i": "r",
    "t": "CPI m/m",
-   "f": "0.4%",
-   "p": "0.8%"
+   "f": "-0.3%",
+   "p": "0.2%"
   },
   {
-   "u": "2026-11-25T00:30:00Z",
-   "c": "AUD",
+   "u": "2026-12-02T08:40:00Z",
+   "c": "EUR",
+   "i": "g",
+   "t": "ECB President Lagarde Speaks"
+  },
+  {
+   "u": "2026-12-03T09:00:00Z",
+   "c": "EUR",
+   "i": "g",
+   "t": "ECB President Lagarde Speaks"
+  },
+  {
+   "u": "2026-12-03T15:00:00Z",
+   "c": "USD",
+   "i": "g",
+   "t": "ISM Services PMI",
+   "f": "54.6",
+   "p": "54.5"
+  },
+  {
+   "u": "2026-12-04T13:30:00Z",
+   "c": "CAD",
    "i": "r",
-   "t": "CPI y/y",
-   "f": "4.7%",
+   "t": "Employment Change",
+   "f": "20.3K",
+   "p": "-4.7K"
+  },
+  {
+   "u": "2026-12-04T13:30:00Z",
+   "c": "CAD",
+   "i": "r",
+   "t": "Unemployment Rate",
+   "f": "6.7%",
+   "p": "6.7%"
+  },
+  {
+   "u": "2026-12-04T13:30:00Z",
+   "c": "USD",
+   "i": "r",
+   "t": "Average Hourly Earnings m/m",
+   "f": "0.3%",
+   "p": "0.4%"
+  },
+  {
+   "u": "2026-12-04T13:30:00Z",
+   "c": "USD",
+   "i": "r",
+   "t": "Non-Farm Employment Change",
+   "f": "92K",
+   "p": "165K"
+  },
+  {
+   "u": "2026-12-04T13:30:00Z",
+   "c": "USD",
+   "i": "r",
+   "t": "Unemployment Rate",
+   "f": "4.1%",
+   "p": "4.1%"
+  },
+  {
+   "u": "2026-12-04T15:00:00Z",
+   "c": "USD",
+   "i": "g",
+   "t": "Prelim UoM Consumer Sentiment",
+   "f": "53.1",
+   "p": "51.0"
+  },
+  {
+   "u": "2026-12-04T15:00:00Z",
+   "c": "USD",
+   "i": "g",
+   "t": "Prelim UoM Inflation Expectations",
    "p": "4.3%"
-  },
-  {
-   "u": "2026-11-25T00:30:00Z",
-   "c": "AUD",
-   "i": "r",
-   "t": "Trimmed Mean CPI m/m",
-   "f": "0.3%",
-   "p": "0.3%"
-  },
-  {
-   "u": "2026-11-25T13:30:00Z",
-   "c": "USD",
-   "i": "r",
-   "t": "Core PCE Price Index m/m",
-   "f": "0.3%",
-   "p": "0.3%"
-  },
-  {
-   "u": "2026-11-25T13:30:00Z",
-   "c": "USD",
-   "i": "r",
-   "t": "Prelim GDP q/q",
-   "f": "3.5%",
-   "p": "3.4%"
-  },
-  {
-   "u": "2026-11-25T13:30:00Z",
-   "c": "USD",
-   "i": "g",
-   "t": "Prelim GDP Price Index q/q",
-   "f": "2.3%",
-   "p": "2.3%"
-  },
-  {
-   "u": "2026-11-25T14:15:00Z",
-   "c": "GBP",
-   "i": "g",
-   "t": "Monetary Policy Report Hearings"
-  },
-  {
-   "u": "2026-11-26T23:30:00Z",
-   "c": "JPY",
-   "i": "g",
-   "t": "Tokyo Core CPI y/y",
-   "f": "3.0%",
-   "p": "2.6%"
   }
  ]
 }
