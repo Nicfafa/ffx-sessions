@@ -2,185 +2,180 @@
  "source": "Forex Factory calendar feed",
  "events": [
   {
-   "u": "2026-11-29T10:15:00Z",
-   "c": "All",
+   "u": "2026-12-07T09:15:00Z",
+   "c": "GBP",
    "i": "g",
-   "t": "OPEC-JMMC Meetings"
+   "t": "BOE Gov Bailey Speaks"
   },
   {
-   "u": "2026-11-29T11:15:00Z",
-   "c": "All",
-   "i": "g",
-   "t": "OPEC Meetings"
-  },
-  {
-   "u": "2026-11-29T11:15:00Z",
+   "u": "2026-12-07T13:30:00Z",
    "c": "EUR",
-   "i": "g",
-   "t": "Spanish Parliamentary Election"
-  },
-  {
-   "u": "2026-11-30T01:05:00Z",
-   "c": "JPY",
    "i": "r",
-   "t": "BOJ Gov Ueda Speaks"
+   "t": "ECB President-Designate Hernandez de Cos Speaks"
   },
   {
-   "u": "2026-11-30T07:29:00Z",
+   "u": "2026-12-08T03:30:00Z",
+   "c": "AUD",
+   "i": "r",
+   "t": "Cash Rate",
+   "f": "4.85%",
+   "p": "4.85%"
+  },
+  {
+   "u": "2026-12-08T03:30:00Z",
+   "c": "AUD",
+   "i": "r",
+   "t": "RBA Rate Statement"
+  },
+  {
+   "u": "2026-12-08T04:30:00Z",
+   "c": "AUD",
+   "i": "r",
+   "t": "RBA Press Conference"
+  },
+  {
+   "u": "2026-12-09T01:00:00Z",
+   "c": "NZD",
+   "i": "r",
+   "t": "Official Cash Rate",
+   "f": "3.00%",
+   "p": "2.75%"
+  },
+  {
+   "u": "2026-12-09T01:00:00Z",
+   "c": "NZD",
+   "i": "r",
+   "t": "RBNZ Monetary Policy Statement"
+  },
+  {
+   "u": "2026-12-09T01:00:00Z",
+   "c": "NZD",
+   "i": "r",
+   "t": "RBNZ Rate Statement"
+  },
+  {
+   "u": "2026-12-09T02:00:00Z",
+   "c": "NZD",
+   "i": "r",
+   "t": "RBNZ Press Conference"
+  },
+  {
+   "u": "2026-12-09T09:10:00Z",
    "c": "EUR",
    "i": "g",
-   "t": "German Prelim CPI m/m",
-   "f": "-0.3%",
-   "p": "-0.2%"
+   "t": "ECB President Lagarde Speaks"
   },
   {
-   "u": "2026-11-30T13:30:00Z",
+   "u": "2026-12-09T14:45:00Z",
    "c": "CAD",
    "i": "r",
-   "t": "GDP m/m",
+   "t": "BOC Rate Statement"
+  },
+  {
+   "u": "2026-12-09T14:45:00Z",
+   "c": "CAD",
+   "i": "r",
+   "t": "Overnight Rate",
+   "f": "2.75%",
+   "p": "2.50%"
+  },
+  {
+   "u": "2026-12-09T15:30:00Z",
+   "c": "CAD",
+   "i": "r",
+   "t": "BOC Press Conference"
+  },
+  {
+   "u": "2026-12-09T19:00:00Z",
+   "c": "USD",
+   "i": "r",
+   "t": "Federal Funds Rate",
+   "f": "4.25%",
+   "p": "4.00%"
+  },
+  {
+   "u": "2026-12-09T19:00:00Z",
+   "c": "USD",
+   "i": "r",
+   "t": "FOMC Economic Projections"
+  },
+  {
+   "u": "2026-12-09T19:00:00Z",
+   "c": "USD",
+   "i": "r",
+   "t": "FOMC Statement"
+  },
+  {
+   "u": "2026-12-09T19:30:00Z",
+   "c": "USD",
+   "i": "r",
+   "t": "FOMC Press Conference"
+  },
+  {
+   "u": "2026-12-10T08:30:00Z",
+   "c": "CHF",
+   "i": "r",
+   "t": "SNB Monetary Policy Assessment"
+  },
+  {
+   "u": "2026-12-10T08:30:00Z",
+   "c": "CHF",
+   "i": "r",
+   "t": "SNB Policy Rate",
+   "f": "0.00%",
+   "p": "0.00%"
+  },
+  {
+   "u": "2026-12-10T09:00:00Z",
+   "c": "CHF",
+   "i": "r",
+   "t": "SNB Press Conference"
+  },
+  {
+   "u": "2026-12-10T13:30:00Z",
+   "c": "USD",
+   "i": "r",
+   "t": "Core CPI m/m",
+   "f": "0.2%",
+   "p": "0.3%"
+  },
+  {
+   "u": "2026-12-10T13:30:00Z",
+   "c": "USD",
+   "i": "r",
+   "t": "Core CPI y/y",
+   "f": "2.9%",
+   "p": "2.6%"
+  },
+  {
+   "u": "2026-12-10T13:30:00Z",
+   "c": "USD",
+   "i": "r",
+   "t": "CPI m/m",
    "f": "-0.1%",
-   "p": "0.0%"
-  },
-  {
-   "u": "2026-11-30T14:30:00Z",
-   "c": "EUR",
-   "i": "g",
-   "t": "ECB President Lagarde Speaks"
-  },
-  {
-   "u": "2026-11-30T16:30:00Z",
-   "c": "EUR",
-   "i": "g",
-   "t": "ECB President Lagarde Speaks"
-  },
-  {
-   "u": "2026-12-01T08:15:00Z",
-   "c": "AUD",
-   "i": "r",
-   "t": "RBA Gov Bullock Speaks"
-  },
-  {
-   "u": "2026-12-01T10:00:00Z",
-   "c": "EUR",
-   "i": "g",
-   "t": "Core CPI Flash Estimate y/y",
-   "f": "2.6%",
-   "p": "2.5%"
-  },
-  {
-   "u": "2026-12-01T10:00:00Z",
-   "c": "EUR",
-   "i": "g",
-   "t": "CPI Flash Estimate y/y",
-   "f": "3.8%",
-   "p": "4.0%"
-  },
-  {
-   "u": "2026-12-01T15:00:00Z",
-   "c": "USD",
-   "i": "g",
-   "t": "ISM Manufacturing PMI",
-   "f": "55.0",
-   "p": "55.5"
-  },
-  {
-   "u": "2026-12-01T15:00:00Z",
-   "c": "USD",
-   "i": "g",
-   "t": "JOLTS Job Openings",
-   "f": "7.44M",
-   "p": "7.52M"
-  },
-  {
-   "u": "2026-12-02T00:30:00Z",
-   "c": "AUD",
-   "i": "r",
-   "t": "GDP q/q",
-   "f": "0.5%",
    "p": "0.4%"
   },
   {
-   "u": "2026-12-02T07:30:00Z",
-   "c": "CHF",
+   "u": "2026-12-10T13:30:00Z",
+   "c": "USD",
    "i": "r",
-   "t": "CPI m/m",
-   "f": "-0.2%",
+   "t": "CPI y/y",
+   "f": "3.7%",
+   "p": "3.7%"
+  },
+  {
+   "u": "2026-12-11T07:00:00Z",
+   "c": "GBP",
+   "i": "r",
+   "t": "GDP m/m",
+   "f": "0.1%",
    "p": "0.2%"
   },
   {
-   "u": "2026-12-02T08:40:00Z",
-   "c": "EUR",
-   "i": "g",
-   "t": "ECB President Lagarde Speaks"
-  },
-  {
-   "u": "2026-12-03T09:00:00Z",
-   "c": "EUR",
-   "i": "g",
-   "t": "ECB President Lagarde Speaks"
-  },
-  {
-   "u": "2026-12-03T15:00:00Z",
+   "u": "2026-12-11T19:00:00Z",
    "c": "USD",
    "i": "g",
-   "t": "ISM Services PMI",
-   "f": "54.6",
-   "p": "54.5"
-  },
-  {
-   "u": "2026-12-04T13:30:00Z",
-   "c": "CAD",
-   "i": "r",
-   "t": "Employment Change",
-   "f": "19.2K",
-   "p": "-4.7K"
-  },
-  {
-   "u": "2026-12-04T13:30:00Z",
-   "c": "CAD",
-   "i": "r",
-   "t": "Unemployment Rate",
-   "f": "6.7%",
-   "p": "6.7%"
-  },
-  {
-   "u": "2026-12-04T13:30:00Z",
-   "c": "USD",
-   "i": "r",
-   "t": "Average Hourly Earnings m/m",
-   "f": "0.3%",
-   "p": "0.4%"
-  },
-  {
-   "u": "2026-12-04T13:30:00Z",
-   "c": "USD",
-   "i": "r",
-   "t": "Non-Farm Employment Change",
-   "f": "92K",
-   "p": "165K"
-  },
-  {
-   "u": "2026-12-04T13:30:00Z",
-   "c": "USD",
-   "i": "r",
-   "t": "Unemployment Rate",
-   "f": "4.1%",
-   "p": "4.1%"
-  },
-  {
-   "u": "2026-12-04T15:00:00Z",
-   "c": "USD",
-   "i": "g",
-   "t": "Prelim UoM Consumer Sentiment",
-   "f": "53.4",
-   "p": "51.0"
-  },
-  {
-   "u": "2026-12-04T15:00:00Z",
-   "c": "USD",
-   "i": "g",
-   "t": "Prelim UoM Inflation Expectations",
-   "p": "4.3%"
+   "t": "FOMC Member Waller Speaks"
   }
  ]
 }
