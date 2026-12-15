@@ -54,7 +54,7 @@
    "c": "USD",
    "i": "r",
    "t": "PPI m/m",
-   "f": "-0.2%",
+   "f": "-0.1%",
    "p": "0.3%"
   },
   {
@@ -76,7 +76,7 @@
    "c": "EUR",
    "i": "g",
    "t": "French Flash Manufacturing PMI",
-   "f": "48.0",
+   "f": "47.9",
    "p": "47.9"
   },
   {
@@ -100,7 +100,7 @@
    "c": "EUR",
    "i": "g",
    "t": "German Flash Services PMI",
-   "f": "54.7",
+   "f": "54.6",
    "p": "54.0"
   },
   {
@@ -148,7 +148,7 @@
    "c": "AUD",
    "i": "r",
    "t": "Employment Change",
-   "f": "20.5K",
+   "f": "23.0K",
    "p": "-43.5K"
   },
   {
@@ -176,7 +176,7 @@
    "c": "GBP",
    "i": "r",
    "t": "MPC Official Bank Rate Votes",
-   "f": "6-0-3",
+   "f": "5-0-4",
    "p": "9-0-0"
   },
   {
@@ -206,7 +206,7 @@
    "c": "USD",
    "i": "g",
    "t": "Philly Fed Manufacturing Index",
-   "f": "11.8",
+   "f": "12.3",
    "p": "6.3"
   },
   {
@@ -240,7 +240,7 @@
    "c": "GBP",
    "i": "g",
    "t": "Retail Sales m/m",
-   "f": "-0.2%",
+   "f": "-0.3%",
    "p": "0.7%"
   },
   {
