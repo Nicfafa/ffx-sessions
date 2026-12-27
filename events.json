@@ -2,58 +2,10 @@
  "source": "Forex Factory calendar feed",
  "events": [
   {
-   "u": "2026-12-22T15:00:00Z",
-   "c": "USD",
-   "i": "g",
-   "t": "CB Consumer Confidence",
-   "f": "101.6",
-   "p": "103.3"
-  },
-  {
-   "u": "2026-12-23T13:30:00Z",
-   "c": "CAD",
-   "i": "r",
-   "t": "GDP m/m",
-   "f": "0.2%",
-   "p": "-0.3%"
-  },
-  {
-   "u": "2026-12-23T13:30:00Z",
+   "u": "2026-12-30T19:00:00Z",
    "c": "USD",
    "i": "r",
-   "t": "Core PCE Price Index m/m",
-   "f": "0.2%",
-   "p": "0.3%"
-  },
-  {
-   "u": "2026-12-23T13:30:00Z",
-   "c": "USD",
-   "i": "r",
-   "t": "Final GDP q/q",
-   "f": "4.3%",
-   "p": "4.3%"
-  },
-  {
-   "u": "2026-12-23T13:30:00Z",
-   "c": "USD",
-   "i": "g",
-   "t": "Final GDP Price Index q/q",
-   "f": "1.9%",
-   "p": "1.9%"
-  },
-  {
-   "u": "2026-12-24T03:44:00Z",
-   "c": "JPY",
-   "i": "r",
-   "t": "BOJ Gov Ueda Speaks"
-  },
-  {
-   "u": "2026-12-24T23:30:00Z",
-   "c": "JPY",
-   "i": "g",
-   "t": "Tokyo Core CPI y/y",
-   "f": "3.2%",
-   "p": "2.9%"
+   "t": "FOMC Meeting Minutes"
   }
  ]
 }
