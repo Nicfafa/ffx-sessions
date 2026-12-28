@@ -2,6 +2,12 @@
  "source": "Forex Factory calendar feed",
  "events": [
   {
+   "u": "2026-12-28T14:30:00Z",
+   "c": "USD",
+   "i": "g",
+   "t": "President Trump Speaks"
+  },
+  {
    "u": "2026-12-30T19:00:00Z",
    "c": "USD",
    "i": "r",
