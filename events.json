@@ -12,6 +12,12 @@
    "c": "USD",
    "i": "r",
    "t": "FOMC Meeting Minutes"
+  },
+  {
+   "u": "2027-01-02T14:00:00Z",
+   "c": "USD",
+   "i": "g",
+   "t": "President Trump Speaks"
   }
  ]
 }
